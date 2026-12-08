@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+header, footer {
+      background: #4E0707;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+nav.sidebar {
+width: 150px;
+background: #e6e6e6;
+padding: 20px;
+box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+nav.sidebar ul {
+list-style: none;
+padding: 0;
+}
+nav.sidebar li {
+margin-bottom: 12px;
+}
+nav.sidebar a {
+text-decoration: none;
+color: #003366;
+font-weight: bold;
+cursor: pointer;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #A91B0D;
+}
+
+li {
+  float: left;
+}
+
+li a,.dropbtn {
+display: inline-block;
+color: white;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+li a:hover,.dropdown:hover .dropbtn {
+background-color: #4E0707;
+}
+.dropdown-content {
+display: none;
+position: absolute;
+background-color:
+#A91B0D;
+min-width: 160px;
+}
+
+.dropdown-content a {
+color: white;
+padding: 12px 16px;
+text-decoration: none;
+display: block;
+text-align: left;
+}
+.dropdown-content a:hover {background-color:
+#4E0707;}
+.dropdown:hover .dropdown-content {
+display: block;
+}
+
+main.content {
+flex: 1;
+padding: 20px;
+background: #f8f8f8;
+overflow-y: auto;
+} 
+
+.container {
+    flex: 1;
+    display: flex;
+    height: 75%;
+}
+
+</style>
+</head>
+<body>
+<header>
+<h2>SDIHS</h2>
+<h4>Santo Domingo Integrated Highschool</h4>
+<p>Santo Domingo Integrated Highschool</p>
+</header>
+
+<ul>
+<li><a href="#" onclick="loadContent('home')">
+Home</a></li>
+
+<li class="dropdown">
+<a href="javascript:void(0)"
+class="dropbtn">Term 1</a>
+<div class="dropdown-content">
+<a href="#" onclick="loadContent('digitalart')">Digital Art</a>
+<a href="#" onclick="loadContent('digitalinfo')">Information About Digital Art</a>
+</div>
+</li>
+
+
+<li class="dropdown">
+<a href="javascript:void(0)" class="dropbtn">Term 2</a>
+<div class="dropdown-content">
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/vcmpheart1.html">Activity 1 - Working with elements</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/vmcpheart.html">Activity 2 - Working with attributes</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/imagesheart.html">Activity 3 - Images</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/e-portfolio.html">Activity 4 - Borders</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/link.html">Activity 5 - Links</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/link.html">Activity 6 - Buttons</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/listattendance.html">Activity 7 - List</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/table2.html">Activity 8 - Table</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/alignment.html">Activity 9 - Alignment</a>
+<a href="http://127.0.0.1:22569/main/0/storage/emulated/0/animation2.html">Activity 10 - Animation</a>
+</div>
+</li>
+
+
+<li><a href="#" onclick="loadContent('term3')">Term 3</a></li>
+<li><a href="#" onclick="loadContent('about')">About</a></li>
+</ul>
+
+<div class="container">
+<nav class="sidebar">
+<ul>
+<li><a onclick="loadContent('mission')">Mission</a></li>
+<li><a onclick="loadContent('info1')">Vision</a>
+</li>
+<li><a onclick="loadContent('info2')">Core Values</a>
+</li>
+<li><a onclick="loadContent('info3')">philosophy</a>
+</li>
+</ul>
+</nav>
+
+<main class="content" id="main-content">
+  <h2>Welcome to SDIHS!</h2>
+  <p>Welcome to the official student portfolio of Santo Domingo Integrated High School. This website contains our learning activities, digital works, and other academic outputs.</p>
+</main>
+</div>
+
+<footer>
+<p>&copy; batang Santo likas na mabait, matalino, at aktibo /10 pulag</p>
+</footer>
+
+<script>
+ function loadContent(section) {
+  const contentArea = document.getElementById('main-content');
+  
+  if (section === 'home') {
+    contentArea.innerHTML = `
+     <h2>Welcome to SDIHS!</h2>
+     <p>Welcome to the official student portfolio of Santo Domingo Integrated High School. This website contains our learning activities, digital works, and other academic outputs.</p>`;
+  }
+
+
+  else if (section === 'digitalart') {
+    contentArea.innerHTML = `
+     <h2>Digital Art</h2>
+     <p>Welcome to Term 1!</p>
+     <p>Digital Art is a form of art created using digital technology, such as computers, tablets, and other electronic devices.</p>
+     <p>It allows artists to express their creativity through digital illustrations, graphic designs, paintings, and other visual creations.</p>
+
+     <h3>Example of a Digital Artwork</h3>
+     <p>Here is an example of a digital artwork that I created:</p>
+     <img src="apple.png" width="400">
+     <p>Artwork by: Heart Sumaria</p>`;
+  }
+
+
+  else if (section === 'digitalinfo') {
+    contentArea.innerHTML = `
+     <h2>Information About Digital Art</h2>
+     <p>Digital Art uses technology as a medium for creating artistic works.</p>
+     <p>It includes digital painting, photo manipulation, graphic design, animation, and digital illustration.</p>
+     <p>Digital Art allows artists to explore different techniques, tools, and styles while expressing their imagination and creativity.</p>`;
+  }
+
+  else if (section === 'term3') {
+    contentArea.innerHTML = `
+     <h2>Term 3</h2>
+     <p>Term 3 activities and contents are not yet available.</p>
+     <p>Please stay tuned for future updates!</p>`;
+  }
+
+  else if (section === 'about') {
+    contentArea.innerHTML = `
+     <h2>About</h2>
+     <p>Facebook Page:</p>
+     <a href="https://www.facebook.com" target="_blank">Visit Facebook</a>`;
+  }
+
+  else if (section === 'mission') {
+    contentArea.innerHTML = `
+     <h2>Mission</h2>
+     <p>We dream of Filipinos </p><p>
+who passionately love their country
+and whose values and competencies
+enable them to realize their full potential </p><p>
+and contribute meaningfully to building the nation.</p><p>
+
+As a learner-centered public institution,
+the Department of Education
+continuously improves itself
+to better serve its stakeholders</p>`;
+  }
+  else if (section === 'info1') {
+    contentArea.innerHTML = `
+     <h2>Vision</h2>
+     <p>To protect and promote the right of every Filipino to quality,</p><p> equitable, culture-based, and complete basic education where:</p><p>
+
+Students learn in a child-friendly, gender-sensitive, safe, and motivating environment.</p><p>
+Teachers facilitate learning and constantly nurture every learner.
+Administrators and staff, as stewards of the institution, ensure an enabling and supportive environment for effective learning to happen.</p><p>
+Family, community, and other stakeholders are actively engaged and share responsibility for developing life-long learners. </p>`;
+  }
+  else if (section === 'info2') {
+    contentArea.innerHTML = `
+     <h2>core values</h2>
+     <p>Maka-Diyos</p><p>Maka-tao</p><p>Makakalikasan</p><p>and Makabansa</p>`;
+  }
+  else if (section === 'info3') {
+    contentArea.innerHTML = `
+     <h2>philosophy</h2>
+     <p>Essentialism: </p><p>Focuses on teaching basic skills and core universal values. It shows in DepEd's core values and prescribed curriculum standards.</p><p>
+Progressivism:</p><p>
+Centers on the learner. It appears in child-friendly, experiential, and hands-on teaching approaches.</p><p>
+Existentialism:</p><p>
+Gives students freedom of choice. It appears in Senior High School where students pick specializations based on their interests and abilities.</p><p>
+Perennialism:</p><p>
+Promotes lasting, universal values to build good citizenship in a safe school environment.</p><p>
+Pragmatism: </p><p>
+Focuses on practical learning to help students realize their full potential and contribute to society.</p><p>
+Reconstructionism:</p><p>
+Views the school as an agent of social change by preparing students to address community and global issues.</p>`;
+  }
+}
+</script>
+</body>
+</html>
